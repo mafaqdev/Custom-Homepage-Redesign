@@ -4,8 +4,7 @@ A custom homepage redesign featuring advanced JavaScript functionality, interact
 
 ## Project Preview
 
-### Homepage Video Demo
-
+https://github.com/user-attachments/assets/fe87d79a-e3b3-4b28-9987-ea264c53b2d1
 
 ## Key Features
 
