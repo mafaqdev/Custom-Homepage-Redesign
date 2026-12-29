@@ -6,6 +6,10 @@ A custom homepage redesign featuring advanced JavaScript functionality, interact
 
 https://github.com/user-attachments/assets/fe87d79a-e3b3-4b28-9987-ea264c53b2d1
 
+## Client Review
+
+https://www.youtube.com/watch?v=V9NFO3B1LL0
+
 ## Key Features
 
 - Custom homepage redesign and frontend development.
